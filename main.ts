@@ -1,0 +1,16 @@
+// Seven-Day Desk-Break Plan — writes the entry text to /output/entry.txt.
+// Node 22, no dependencies. Runs from any cwd; uses only absolute paths.
+import { mkdirSync, writeFileSync } from "node:fs";
+
+const ENTRY = `7-Day Desk-Break Plan: 5 min a day, no equipment, at your desk. Move slowly; stop if anything hurts.
+
+Day 1 · 10:00 Neck: chin tucks ×10, ear-to-shoulder hold 15s each side, slow shoulder rolls ×10. Finish: breathe in 4, out 6, ×3.
+Day 2 · 11:00 Eyes: look 20 feet away for 20 seconds, ×6; palm your eyes 30s; slow blinks ×10. Then repeat 20-20-20 every 20 min.
+Day 3 · 14:00 Shoulders: squeeze shoulder blades ×10, hold 5s; arm circles ×10 each way; chest opener, hands clasped behind back, hold 20s.
+Day 4 · 10:30 Back: seated twist, hold 20s each side; chair cat-cow ×8; stand, hands on hips, gentle back bend, hold 10s.
+Day 5 · 15:00 Hands: wrist circles ×10 each way; finger spreads ×10; fist open-close ×10; shake hands out 10s.
+Day 6 · 11:30 Posture: sit tall, feet flat; chin tucks ×10; shoulder-blade squeezes ×10, hold 5s; stand tall 30s; walk 1 minute.
+Day 7 · 16:00 Breathing reset: sit tall; breathe in 4, hold 4, out 6, ×5; then repeat one favourite move from each day, 20s each.`;
+
+mkdirSync("/output", { recursive: true });
+writeFileSync("/output/entry.txt", ENTRY, "utf8");
